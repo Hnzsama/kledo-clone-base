@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Allow: /sitemap.xml
+Disallow: /dashboard
+Disallow: /sales/
+Disallow: /purchases/
+Disallow: /cashier
+Disallow: /payroll/
+Disallow: /settings
+Disallow: /company-settings
+Disallow: /reports/
+
+Sitemap: /sitemap.xml
